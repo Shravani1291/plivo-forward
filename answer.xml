@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+    <Speak>Connecting your call. Please wait.</Speak>
+    <Dial callerId="+18322555336">
+        <Number>+919962203021</Number>
+    </Dial>
+</Response>
